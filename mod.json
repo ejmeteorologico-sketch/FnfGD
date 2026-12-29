@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "tunombre.duelo_ritmico",
+    "name": "Duelo Ritmico",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Convierte tus niveles en un duelo de ritmo de 4 flechas."
+}
